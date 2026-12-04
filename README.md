@@ -56,3 +56,11 @@ src/
   styles.css
 package.json
 ```
+
+
+## Módulos relacionados da Sprint
+
+- [Gerenciamento de Entregas](https://github.com/rlzp123/Gerenciamento-de-Entregas-) — cadastro, consulta, atualização de status e acompanhamento das datas previstas e realizadas.
+- [Testes de Entregas e Alertas](https://github.com/rlzp123/Testar-Funcionalidades-de-Entregas-e-Alertas) — testes automatizados das regras de prazo, geração de alertas, filtros e fluxo de tratamento.
+
+> Os módulos usam dados demonstrativos e ainda não estão conectados a um backend compartilhado.
