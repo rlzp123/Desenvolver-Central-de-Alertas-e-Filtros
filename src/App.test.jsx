@@ -30,7 +30,7 @@ describe('Central de alertas', () => {
   it('marca todos os alertas como lidos', () => {
     render(<App />);
     fireEvent.click(screen.getByRole('button', { name: /Marcar todos como lidos/ }));
-    fireEvent.click(screen.getByRole('button', { name: 'Não lidos' }));
+    fireEvent.click(screen.getByRole('button', { name: /Não lidos/ }));
     expect(screen.getByText('Nenhum alerta encontrado')).toBeInTheDocument();
   });
 
